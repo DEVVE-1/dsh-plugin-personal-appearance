@@ -1,10 +1,13 @@
 {
   "name": "personal-appearance",
-  "version": "1.5.1",
+  "version": "1.8.0",
   "license": "MIT",
   "description": "标题栏「个性化外观」入口：次级菜单里切换主题（Codex / Claude Code，含思考中的鲸尾图标）、圆角风格、毛玻璃与动效，即时生效。",
   "type": "module",
   "main": "lib/index.js",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/DEVVE-1/dsh-plugin-personal-appearance.git"
